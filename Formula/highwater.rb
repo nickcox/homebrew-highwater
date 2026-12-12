@@ -5,23 +5,23 @@ class Highwater < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/nickcox/highwater/releases/download/v0.8.0/highwater-0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "d0d1f9efde479b97b5d81aed6cb2f67c48a07bf078a231f0faffd6a133a41cd1"
+      url "https://github.com/nickcox/highwater/releases/download/v0.9.0/highwater-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8eae6cd6e9474494d218c91e740110bf92252fa7e83f941e800fe4aaf6d0b12c"
     end
     on_intel do
-      url "https://github.com/nickcox/highwater/releases/download/v0.8.0/highwater-0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4145c318c8dce9c356ab1d1cb5c9aef56e727d08b1d7b8d18e33038ab52a77a1"
+      url "https://github.com/nickcox/highwater/releases/download/v0.9.0/highwater-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "364f8f1eea0a88feda0eb55eda89b281883d7c94f1c65c9a71264f864f4057c1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nickcox/highwater/releases/download/v0.8.0/highwater-0.8.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e70a8605c00f002b019590b3dc41f3fbaddb3f972edc7c39431ec4d363cd31c7"
+      url "https://github.com/nickcox/highwater/releases/download/v0.9.0/highwater-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "ed1f8ff919195d94b3a52b0b9decf063318da95988c79ef6b493e5f0355c70d7"
     end
     on_intel do
-      url "https://github.com/nickcox/highwater/releases/download/v0.8.0/highwater-0.8.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "33210645c9ff1a6eb20529d24e08068e0930c4fba7a024c9dd85ec42780e8848"
+      url "https://github.com/nickcox/highwater/releases/download/v0.9.0/highwater-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "284d9aae2ebde13b447aa490eec9e9b3499df786391fb71393bdd9f71a294f46"
     end
   end
 
